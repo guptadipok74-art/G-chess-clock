@@ -1,0 +1,6 @@
+{
+  "name": "G-chess clock",
+  "description": "Precision tournament chess clock with increment, delay, custom time controls, and responsive over-the-board play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
